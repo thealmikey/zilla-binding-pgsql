@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<licensePluginReport goal="CHECK" timestamp="1757870427891">
+    <module artifactId="binding-pgsql" groupId="io.aklivity.zilla" version="develop-SNAPSHOT"/>
+    <files>
+        <file path="src/main/antlr4/io/aklivity/zilla/runtime/binding/pgsql/parser/PostgreSqlLexer.g4" result="PRESENT"/>
+        <file path="src/main/antlr4/io/aklivity/zilla/runtime/binding/pgsql/parser/PostgreSqlParser.g4" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/internal/PgsqlBinding.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/internal/PgsqlBindingContext.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/internal/PgsqlBindingFactorySpi.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/internal/PgsqlConfiguration.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/internal/config/PgsqlBindingConfig.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/internal/config/PgsqlRouteConfig.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/internal/stream/PgsqlClientFactory.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/internal/stream/PgsqlServerFactory.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/internal/stream/PgsqlState.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/internal/stream/PgsqlStreamFactory.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/LexerDispatchingErrorListener.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/ParserDispatchingErrorListener.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/PgsqlParser.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/PostgreSqlLexerBase.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/PostgreSqlParserBase.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/listener/SqlAlterZtableTopicListener.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/listener/SqlCommandListener.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/listener/SqlCreateFunctionListener.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/listener/SqlCreateZfunctionListener.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/listener/SqlCreateZtableTopicListener.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/listener/SqlCreateZviewListener.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/listener/SqlDropListener.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/listener/SqlShowListener.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/model/Alter.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/model/AlterExpression.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/model/CreateFunction.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/model/CreateZfunction.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/model/CreateZtable.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/model/CreateZview.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/model/Drop.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/model/FunctionArgument.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/model/Operation.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/model/Select.java" result="PRESENT"/>
+        <file path="src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/model/ZtableColumn.java" result="PRESENT"/>
+        <file path="src/main/moditect/module-info.java" result="PRESENT"/>
+        <file path="src/main/zilla/protocol.idl" result="PRESENT"/>
+        <file path="src/test/java/io/aklivity/zilla/runtime/binding/pgsql/internal/stream/ClientIT.java" result="PRESENT"/>
+        <file path="src/test/java/io/aklivity/zilla/runtime/binding/pgsql/internal/stream/ServerIT.java" result="PRESENT"/>
+        <file path="src/test/java/io/aklivity/zilla/runtime/binding/pgsql/parser/PgsqlParserTest.java" result="PRESENT"/>
+    </files>
+</licensePluginReport>
